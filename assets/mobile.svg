@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="278" viewBox="0 0 480 278" role="img" aria-labelledby="bio">
+  <title id="bio">Kevin's background and home lab</title>
+  <rect x="4.5" width="471" height="278" fill="#101116"/>
+  <path d="M4.5 0v278M475.5 0v278" stroke="#55535a"/>
+  <path d="M10 0v278M470 0v278" stroke="#76362e"/>
+  <path d="M10 0v30M470 0v30" stroke="#ff5130" stroke-width="6"/>
+  <path d="M19 0v278M461 0v278" stroke="#2b2a32" stroke-width="9" stroke-dasharray="1 2"/>
+  <path d="M27 0v278M453 0v278" stroke="#4d4b51"/>
+  <path d="M42 8H438M42 269H438" stroke="#424147"/>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#efece3">
+    <text x="42" y="39">I used to troubleshoot commercial</text>
+    <text x="42" y="67">lighting controls over BACnet and</text>
+    <text x="42" y="95">Modbus. Now I study cybersecurity at</text>
+    <text x="42" y="123">ECPI University.</text>
+    <text x="42" y="164">I run Mosquitto on a Raspberry Pi at</text>
+    <text x="42" y="192">home. I’m using <tspan fill="#ff936c">Sentinel</tspan> to know how</text>
+    <text x="42" y="220">long a sensor can go quiet before I’d</text>
+    <text x="42" y="248">want an alert.</text>
+  </g>
+</svg>
