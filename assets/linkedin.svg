@@ -1,23 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="122" viewBox="0 0 960 122" role="img" aria-label="Kevin Reeves on LinkedIn">
-  <defs>
-    <linearGradient id="base" x2="0" y2="1">
-      <stop stop-color="#101116"/><stop offset="1" stop-color="#25242c"/>
-    </linearGradient>
-    <pattern id="stripes" width="15" height="15" patternUnits="userSpaceOnUse">
-      <path d="M-3 18 18-3" stroke="#4d3a3c" stroke-width="6"/>
-    </pattern>
-  </defs>
-  <path d="M1 0v78l33 33h892l33-33V0" fill="url(#base)" stroke="#54515a"/>
-  <path d="M33 0v67l23 23h848l23-23V0" stroke="#ae432f" fill="none" stroke-width="2"/>
-  <path d="M32 50v17l23 23h137M928 50v17l-23 23H768" fill="none" stroke="#ff5531" stroke-width="5"/>
-  <path d="M85 10h202l-26 59H85zm790 0H673l26 59h176Z" fill="url(#stripes)"/>
-  <path d="M270 69l28-59h364l28 59Z" fill="#173553" stroke="#437799"/>
-  <g font-weight="bold" font-family="Arial,Helvetica,sans-serif">
-    <rect x="354" y="22" width="34" height="34" rx="3" fill="#77c6ff"/>
-    <text x="358" y="50" fill="#102b44" font-size="30">in</text>
-    <text x="407" y="50" letter-spacing="2.6" font-size="27" fill="#eef8ff">LINKEDIN</text>
-    <path d="M578 51l23-23m-21 0h21v21" fill="none" stroke="#90d1ff" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="112" viewBox="0 0 288 112" role="img" aria-label="Kevin Reeves on LinkedIn">
+  <path d="M287 0v95q0 16-16 16H0V0Z" fill="#08080b"/>
+  <path d="M287 0v95q0 16-16 16H0" fill="none" stroke="#39393f" stroke-width="2"/>
+  <path d="M0 0h242" stroke="#37373e" stroke-width="2"/>
+  <g transform="translate(32 24)" font-weight="bold">
+    <path d="M0 0h198l12 12v45H0Z" fill="#0a61a5" stroke="#2589d7"/>
+    <rect x="14" y="13" width="31" height="31" rx="2" fill="white"/>
+    <text x="18" y="39" font-size="27" font-family="Arial,sans-serif" fill="#0a61a5">in</text>
+    <text x="59" y="37" font-family="Consolas,monospace" font-size="23" fill="white">LINKEDIN</text>
+    <path d="M174 36l16-16m-15 0h15v15" fill="none" stroke="#f6f9ff" stroke-width="2.5"/>
   </g>
-  <path d="M314 88h332l-27 23H341z" fill="#0b0d11"/>
-  <path d="M410 100h140" stroke="#ff5732" stroke-width="5" stroke-dasharray="14 4"/>
 </svg>

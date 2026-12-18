@@ -1,16 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="212" viewBox="0 0 960 212" role="img" aria-labelledby="bio">
-  <title id="bio">Kevin's background and home lab</title>
-  <rect x="9" width="942" height="212" fill="#101116"/>
-  <path d="M9 0v212M951 0v212" stroke="#55535a"/>
-  <path d="M20 0v212M940 0v212" stroke="#76362e" stroke-width="2"/>
-  <path d="M20 0v41M940 0v41" stroke="#ff5130" stroke-width="12"/>
-  <path d="M37 0v212M923 0v212" stroke="#2b2a32" stroke-width="20" stroke-dasharray="2 4"/>
-  <path d="M54 0v212M906 0v212" stroke="#4d4b51"/>
-  <path d="M84 12H876M84 199H876" stroke="#424147"/>
-  <g font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#efece3">
-    <text x="85" y="53">I used to troubleshoot commercial lighting controls over BACnet and</text>
-    <text x="85" y="85">Modbus. Now I study cybersecurity at ECPI University.</text>
-    <text x="85" y="135">I run Mosquitto on a Raspberry Pi at home. I’m using <tspan fill="#ff936c">Sentinel</tspan> to know</text>
-    <text x="85" y="167">how long a sensor can go quiet before I’d want an alert.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="181" viewBox="0 0 960 181" role="img" aria-labelledby="bio">
+  <title id="bio">Kevin’s background and home lab</title>
+  <rect width="960" height="181" fill="#08080b"/>
+  <path d="M0 0v181M960 0v181" stroke="#39393f" stroke-width="4"/>
+  <g font-family="Consolas, Liberation Mono, monospace" font-size="21.25" fill="#d7d7dd">
+    <text x="46" y="28">I used to troubleshoot commercial lighting controls over BACnet and</text>
+    <text x="46" y="60">Modbus. Now I study cybersecurity at ECPI University.</text>
+    <text x="46" y="111">I run Mosquitto on a Raspberry Pi at home. I’m using <tspan fill="#ffffff" font-weight="bold">Sentinel</tspan> to know</text>
+    <text x="46" y="143">how long a sensor can go quiet before I’d want an alert.</text>
   </g>
 </svg>
