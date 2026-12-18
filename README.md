@@ -1,7 +1,8 @@
-![Kevin Reeves | Embedded and OT security](assets/board.svg)
+<p align="center">
+  <img src="assets/observare.svg" width="100%" align="top" alt="Kevin Reeves, @Observare9. Cybersecurity, AI and hardware.">
+  <img src="assets/languages.svg" width="70%" align="top" alt="Languages: Python, JavaScript, C and C++"><a href="https://www.linkedin.com/in/kevin-reeves-"><img src="assets/linkedin.svg" width="30%" align="top" alt="Kevin Reeves on LinkedIn"></a>
+</p>
 
 I used to troubleshoot commercial lighting controls over BACnet and Modbus. Now I study cybersecurity at ECPI University.
 
-**[Sentinel](https://github.com/Observare9/sentinel-telemetry)** checks whether a sensor is still taking readings even when its controller stays online. In a [simulated outage](https://github.com/Observare9/sentinel-telemetry/blob/main/timeline.svg), a 90-second timeout gave 19 seconds of warning. A 120-second timeout missed it.
-
-[Replay data](https://github.com/Observare9/sentinel-telemetry/blob/main/demo.csv) · [Test runs](https://github.com/Observare9/sentinel-telemetry/actions/workflows/replay.yml) · [LinkedIn](https://www.linkedin.com/in/kevin-reeves-)
+Running Mosquitto on a Raspberry Pi at home. I’m using [Sentinel](https://github.com/Observare9/sentinel-telemetry) to know how long a sensor can go quiet before I’d want an alert.

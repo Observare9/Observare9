@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="672" height="112" viewBox="0 0 672 112" role="img" aria-label="Languages: Python, JavaScript, C and C++">
+  <path d="M1 0v95q0 16 16 16h656V0Z" fill="#08080b"/>
+  <path d="M1 0v95q0 16 16 16h656" fill="none" stroke="#39393f" stroke-width="2"/>
+  <path d="M46 0h626" stroke="#37373e" stroke-width="2"/>
+  <g fill="#eeeef4" font-family="Consolas,monospace" font-size="23" font-weight="bold">
+    <g transform="translate(46 24)">
+      <path fill="#1b2e42" stroke="#41607c" d="M0 0h162l12 12v45H0Z"/>
+      <path fill="#7cc4f8" d="M24 21v-5q0-5 8-5t8 5v8q0 4-4 4H25q-5 0-5 7h-3q-3 0-3-7t5-5h12v-2Z"/>
+      <path fill="#ffdb64" d="M38 35v5q0 5-8 5t-8-5v-7q0-3 4-3h11q5 0 5-8h3q3 0 3 7t-5 5H31v1Z"/>
+      <path stroke="#152237" stroke-width="3" d="M27 16h3m3 24h3"/>
+      <text x="62" y="37" letter-spacing="1.3">PYTHON</text>
+    </g>
+    <g transform="translate(232 24)">
+      <path fill="#302d24" stroke="#69624c" d="M0 0h185l12 12v45H0Z"/>
+      <rect x="13" y="13" width="31" height="31" fill="#f7df1e"/>
+      <text x="19" y="40" fill="#171719" font-family="Arial,sans-serif" font-size="19">JS</text>
+      <text x="56" y="37">JAVASCRIPT</text>
+    </g>
+    <g transform="translate(441 24)">
+      <path fill="#2a263d" stroke="#615780" d="M0 0h193l12 12v45H0Z"/>
+      <path fill="#bcb2fc" d="M15 18l18-10 18 10v21L33 49 15 39z"/>
+      <text x="25" y="37" fill="#272339" font-family="Arial,sans-serif" font-size="25">C</text>
+      <text x="76" y="37" letter-spacing="1.6">C / C++</text>
+    </g>
+  </g>
+</svg>

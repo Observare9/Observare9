@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="112" viewBox="0 0 288 112" role="img" aria-label="Kevin Reeves on LinkedIn">
+  <path d="M287 0v95q0 16-16 16H0V0Z" fill="#08080b"/>
+  <path d="M287 0v95q0 16-16 16H0" fill="none" stroke="#39393f" stroke-width="2"/>
+  <path d="M0 0h242" stroke="#37373e" stroke-width="2"/>
+  <g transform="translate(32 24)" font-weight="bold">
+    <path d="M0 0h198l12 12v45H0Z" fill="#0a61a5" stroke="#2589d7"/>
+    <rect x="14" y="13" width="31" height="31" rx="2" fill="white"/>
+    <text x="18" y="39" font-size="27" font-family="Arial,sans-serif" fill="#0a61a5">in</text>
+    <text x="59" y="37" font-family="Consolas,monospace" font-size="23" fill="white">LINKEDIN</text>
+    <path d="M174 36l16-16m-15 0h15v15" fill="none" stroke="#f6f9ff" stroke-width="2.5"/>
+  </g>
+</svg>

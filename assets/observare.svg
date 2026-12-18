@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="267" viewBox="0 0 960 267" role="img" aria-labelledby="title">
+  <title id="title">Kevin Reeves · observare9 · Cybersecurity, AI and hardware</title>
+  <style>
+    text { font-family: Consolas, "Liberation Mono", monospace }
+    @media (prefers-reduced-motion: no-preference) {
+      .caret { animation: blink 1.25s steps(1) infinite }
+      .split { animation: split 8s steps(1) infinite }
+      .echo { animation: echo 8s steps(1) infinite }
+    }
+    @keyframes blink { 62% { opacity: 0 } }
+    @keyframes split {
+      0%, 5%, 56%, 59% { transform: translateX(0) }
+      1%, 57% { transform: translateX(-9px) }
+      2.5% { transform: translateX(6px) }
+      4%, 58% { transform: translateX(-3px) }
+    }
+    @keyframes echo {
+      0%, 5%, 56%, 59% { transform: translate(2px, 2px) }
+      1%, 57% { transform: translate(8px, 1px) }
+      3%, 58% { transform: translate(-5px, 2px) }
+    }
+  </style>
+  <defs>
+    <pattern id="phosphor" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#fff"/>
+      <path stroke="#d6d6dc" d="M0 3.5h4"/>
+    </pattern>
+    <path id="e" d="M0 0h55v13H16v12h33v13H16v13h39v13H0Z"/>
+    <path id="v" d="M0 0h17l15 45L47 0h17L41 64H23Z"/>
+    <g id="name">
+      <path d="M0 0h16v25h6L42 0h19L36 31l26 33H42L22 38h-6v26H0Z"/>
+      <use xlink:href="#e" x="69"/>
+      <use xlink:href="#v" x="130"/>
+      <path d="M201 0h40v13h-12v38h12v13h-40V51h12V13h-12Z"/>
+      <path d="M252 0h17l28 38V0h16v64h-16l-29-39v39h-16Z"/>
+      <path fill-rule="evenodd" d="M355 0h50l11 11v23l-10 10h-3l16 20h-20l-15-20h-13v20h-16Zm16 13v18h25l4-4V17l-4-4Z"/>
+      <use xlink:href="#e" x="427"/><use xlink:href="#e" x="492"/>
+      <use xlink:href="#v" x="553"/><use xlink:href="#e" x="624"/>
+      <path d="M699 0h48v13h-40l-3 3v6l3 3h31l10 10v19l-10 10h-50V51h41l3-3v-7l-3-3h-31l-10-10V11Z"/>
+    </g>
+    <clipPath id="steady"><path d="M-8-5h790v21H-8zM-8 21h790v23H-8zM-8 47h790v23H-8z"/></clipPath>
+    <clipPath id="slices"><path d="M-8 16h790v5H-8zM-8 44h790v3H-8z"/></clipPath>
+  </defs>
+  <path d="M1 267V17Q1 1 17 1h926q16 0 16 16v250" fill="#08080b" stroke="#39393f" stroke-width="2"/>
+  <path d="M2 53V17Q2 2 17 2h926q15 0 15 15v36Z" fill="#19191e"/>
+  <path d="M2 53h956" stroke="#34343a"/>
+  <circle cx="30" cy="27" r="7" fill="#ff304f"/>
+  <circle cx="54" cy="27" r="7" fill="#85858e"/>
+  <circle cx="78" cy="27" r="7" fill="#505059"/>
+  <g stroke="#aaaab4" fill="none" stroke-width="2">
+    <rect x="404" y="16" width="27" height="22" rx="4"/>
+    <path d="M410 22l5 5-5 5m8 0h7"/>
+  </g>
+  <text x="445" y="34" font-size="21" fill="#c7c7cf">~/profile</text>
+  <text x="46" y="103" font-size="26"><tspan fill="#89e5b0">observare9</tspan><tspan fill="#dedee2">@</tspan><tspan fill="#ba9aff">lab</tspan><tspan fill="#dadade">:~$ </tspan><tspan fill="#f3f3f5">cat profile.md</tspan></text>
+  <g transform="translate(47 133)">
+    <use class="echo" xlink:href="#name" fill="#ed1637" transform="translate(2 2)"/>
+    <use xlink:href="#name" fill="url(#phosphor)" clip-path="url(#steady)"/>
+    <use class="split" xlink:href="#name" fill="#fff" clip-path="url(#slices)"/>
+    <rect class="caret" x="769" width="30" height="64" fill="#ff2346"/>
+  </g>
+  <text x="46" y="242" fill="#e2e2e9" font-size="26" letter-spacing="1.7">CYBERSECURITY<tspan fill="#ff3757"> / </tspan>AI<tspan fill="#ff3757"> / </tspan>HARDWARE</text>
+</svg>
