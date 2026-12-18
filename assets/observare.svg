@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="267" viewBox="0 0 960 267" role="img" aria-labelledby="title">
-  <title id="title">Kevin Reeves · observare9 · Cybersecurity, AI and hardware</title>
+  <title id="title">Kevin Reeves · observare9 · Cybersecurity, AI, hardware, software and research</title>
   <style>
     text { font-family: Consolas, "Liberation Mono", monospace }
     @media (prefers-reduced-motion: no-preference) {
@@ -59,5 +59,5 @@
     <use class="split" xlink:href="#name" fill="#fff" clip-path="url(#slices)"/>
     <rect class="caret" x="769" width="30" height="64" fill="#ff2346"/>
   </g>
-  <text x="46" y="242" fill="#e2e2e9" font-size="26" letter-spacing="1.7">CYBERSECURITY<tspan fill="#ff3757"> / </tspan>AI<tspan fill="#ff3757"> / </tspan>HARDWARE</text>
+  <text x="46" y="242" fill="#e2e2e9" font-size="26" letter-spacing="1.7" textLength="800" lengthAdjust="spacingAndGlyphs">CYBERSECURITY<tspan fill="#ff3757"> / </tspan>AI<tspan fill="#ff3757"> / </tspan>HARDWARE<tspan fill="#ff3757"> / </tspan>SOFTWARE<tspan fill="#ff3757"> / </tspan>RESEARCH</text>
 </svg>
