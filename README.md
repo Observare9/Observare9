@@ -5,4 +5,4 @@
 
 I used to troubleshoot commercial lighting controls over BACnet and Modbus. Now I study cybersecurity at ECPI University.
 
-I run Mosquitto on a Raspberry Pi at home. I’m using Sentinel to know how long a sensor can go quiet before I’d want an alert.
+Running Mosquitto on a Raspberry Pi at home. I’m using [Sentinel](https://github.com/Observare9/sentinel-telemetry) to know how long a sensor can go quiet before I’d want an alert.
